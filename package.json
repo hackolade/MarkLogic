@@ -74,6 +74,7 @@
         "eslint": "npm:-@0.0.1",
         "brace-expansion": "5.1.2",
         "@fastify/busboy": "3.2.2",
-        "glob": "14.0.6"
+        "glob": "14.0.6",
+        "semver": "7.8.6"
     }
 }
